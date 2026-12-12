@@ -347,3 +347,7 @@ h1,h2,h3,h4{font-family:var(--display);font-weight:800;letter-spacing:-.025em;li
 .fab.show{opacity:1;transform:none;pointer-events:auto}
 @media (min-width:900px){ .fab{display:none} }
 @media (prefers-reduced-motion:reduce){ .fab{transition:none} }
+
+
+/* Nota de transparência sobre o envio do formulário */
+.form-note{color:var(--muted);font-size:.82rem;line-height:1.55;margin-top:-6px;max-width:62ch}
