@@ -19,6 +19,7 @@ function applyLang(l){
       el.setAttribute(attr, t(key));
     });
   });
+  $$("[data-i18n-alt]").forEach(el => el.setAttribute("alt", t(el.dataset.i18nAlt)));
   $$("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === l)));
   document.title = t("meta.title");
   const md = $('meta[name="description"]'); if (md) md.setAttribute("content", t("meta.desc"));
@@ -53,6 +54,7 @@ function setMenu(open){
   burger.setAttribute("aria-expanded", String(open));
   mnav.hidden = !open;
   burgerI.setAttribute("href", open ? "#i-x" : "#i-menu");
+  document.body.style.overflow = open ? "hidden" : "";
 }
 burger.addEventListener("click", () => setMenu(burger.getAttribute("aria-expanded") !== "true"));
 $$("#mnav a").forEach(a => a.addEventListener("click", () => setMenu(false)));
@@ -117,6 +119,7 @@ function setErr(k, bad){
   f.el.setAttribute("aria-invalid", bad ? "true" : "false");
   f.err.dataset.key = bad ? "e." + k : "";
   f.err.textContent = bad ? t("e." + k) : "";
+  f.err.hidden = !bad;
 }
 function clearErr(k){ setErr(k, false); }
 function validate(){
@@ -134,6 +137,10 @@ Object.keys(fields).forEach(k => {
   const clearIfValid = () => { if (f.el.getAttribute("aria-invalid") === "true" && f.ok(f.el.value, f.el)) setErr(k, false); };
   f.el.addEventListener("input", clearIfValid);
   f.el.addEventListener("change", clearIfValid);
+});
+form.addEventListener("reset", () => {
+  Object.keys(fields).forEach(k => clearErr(k));
+  delete fMsg.dataset.auto;
 });
 
 let lastStatus = null;
