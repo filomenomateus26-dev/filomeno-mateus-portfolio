@@ -97,7 +97,7 @@ fMsg.addEventListener("input", () => { delete fMsg.dataset.auto; });
 const form = $("#form"), statusEl = $("#status");
 const fields = {
   name:    { el:$("#f-name"),    err:$("#e-name"),    ok:v => v.trim().length >= 2 },
-  email:   { el:$("#f-email"),   err:$("#e-email"),   ok:v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) },
+  email:   { el:$("#f-email"),   err:$("#e-email"),   ok:v => !v.trim() || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) },
   msg:     { el:$("#f-msg"),     err:$("#e-msg"),     ok:v => v.trim().length >= 10 },
   consent: { el:$("#f-consent"), err:$("#e-consent"), ok:(v, el) => el.checked }
 };
