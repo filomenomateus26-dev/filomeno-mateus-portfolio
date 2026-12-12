@@ -30,7 +30,7 @@ function applyLang(l){
   const ta = $("#f-msg");
   if (ta && ta.dataset.auto) ta.value = t("pre." + ta.dataset.auto);
   if (lastStatus) renderStatus(lastStatus.kind, lastStatus.type);
-  $$(".field .err").forEach(e => { if (e.dataset.key) e.textContent = t(e.dataset.key); });
+  $(".field .e[data-key]").forEach(e => { if (e.dataset.key) e.textContent = t(e.dataset.key); });
   try { localStorage.setItem("fm-lang", l); } catch(e){}
 }
 $$("[data-lang]").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
