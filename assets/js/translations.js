@@ -3,7 +3,7 @@
    ===================================================================== */
 const T = {
 pt:{
-  "skip":"Saltar para o conteúdo","nav.aria":"Principal","nav.menu":"Abrir menu","nav.home":"Início","nav.services":"Serviços","nav.projects":"Projetos","nav.process":"Processo","nav.faq":"Perguntas","nav.contact":"Contacto","lang.aria":"Idioma","cta.talk":"Pedir orçamento","fab.t":"Falar no WhatsApp","fab.aria":"Falar comigo no WhatsApp","role":"Digital Designer & Web Solutions Freelancer",
+  "skip":"Saltar para o conteúdo","nav.aria":"Principal","nav.menu":"Abrir menu","nav.home":"Início","nav.services":"Serviços","nav.projects":"Projetos","nav.process":"Processo","nav.faq":"Dúvidas frequentes","nav.contact":"Contacto","lang.aria":"Idioma","cta.talk":"Pedir orçamento","fab.t":"Falar no WhatsApp","fab.aria":"Falar comigo no WhatsApp","role":"Digital Designer & Web Solutions Freelancer",
   "hero.eyebrow":"DIGITAL DESIGNER & WEB SOLUTIONS FREELANCER", "hero.h1":"Soluções digitais para apresentar o teu negócio e facilitar o próximo passo.",
   "hero.sub":"Ajudo marcas e pequenos negócios a apresentar os seus serviços, comunicar melhor e simplificar tarefas — com websites, conteúdo visual e ferramentas digitais.",
   "hero.cta1":"Pedir orçamento","hero.cta2":"Explorar projetos","hero.label":"Angola + clientes internacionais",
@@ -57,7 +57,7 @@ pt:{
   "meta.title":"Filomeno Mateus — Digital Designer & Web Solutions Freelancer","meta.desc":"Criação de websites, landing pages, conteúdo audiovisual e aplicações web para marcas e negócios em Angola e no mercado internacional. Filomeno Mateus.",
 },
 en:{
-  "skip":"Skip to content","nav.aria":"Main","nav.menu":"Open menu","nav.home":"Home","nav.services":"Services","nav.projects":"Projects","nav.process":"Process","nav.faq":"Questions","nav.contact":"Contact","lang.aria":"Language","cta.talk":"Request a quote","fab.t":"Chat on WhatsApp","fab.aria":"Chat with me on WhatsApp","role":"Digital Designer & Web Solutions Freelancer",
+  "skip":"Skip to content","nav.aria":"Main","nav.menu":"Open menu","nav.home":"Home","nav.services":"Services","nav.projects":"Projects","nav.process":"Process","nav.faq":"FAQs","nav.contact":"Contact","lang.aria":"Language","cta.talk":"Request a quote","fab.t":"Chat on WhatsApp","fab.aria":"Chat with me on WhatsApp","role":"Digital Designer & Web Solutions Freelancer",
   "hero.eyebrow":"DIGITAL DESIGNER & WEB SOLUTIONS FREELANCER", "hero.h1":"Digital solutions to position your business and make the next step easier.",
   "hero.sub":"I help brands and small businesses present their services, communicate clearly, and simplify tasks with websites, visual content, and digital tools.",
   "hero.cta1":"Request a quote","hero.cta2":"Explore projects","hero.label":"Angola + international clients",
