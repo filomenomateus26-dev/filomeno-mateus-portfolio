@@ -378,6 +378,24 @@
   </div>
 </section>
 
+
+<!-- ================= FAQ ================= -->
+<section class="sec faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="faq-h" data-i18n="faq.title">Dúvidas antes de começar?</h2></div>
+    <p class="faq-intro" data-i18n="faq.intro">Algumas respostas para te ajudar a perceber como funciona um projeto comigo.</p>
+    <div class="faq-list">
+      <details class="faq-item"><summary data-i18n="faq.1.q">Quanto custa um projeto?</summary><p data-i18n="faq.1.a">O valor depende do tipo de solução, das funcionalidades, do conteúdo e do âmbito do trabalho. Depois de perceber o que precisas, preparo uma proposta adequada ao projeto.</p></details>
+      <details class="faq-item"><summary data-i18n="faq.2.q">Quanto tempo demora?</summary><p data-i18n="faq.2.a">O prazo depende da dimensão do projeto, dos materiais disponíveis e das funcionalidades pretendidas. O calendário é definido e acordado antes do início do trabalho.</p></details>
+      <details class="faq-item"><summary data-i18n="faq.3.q">O domínio e o alojamento estão incluídos?</summary><p data-i18n="faq.3.a">Quando são necessários, o domínio e o alojamento são contratados e pagos à parte pelo cliente. Posso ajudar a identificar o que é necessário para o projeto.</p></details>
+      <details class="faq-item"><summary data-i18n="faq.4.q">Posso pedir alterações durante o projeto?</summary><p data-i18n="faq.4.a">Sim. As etapas de revisão e o âmbito das alterações são combinados na proposta. Pedidos adicionais que alterem o âmbito podem exigir novo prazo ou orçamento, sempre conversado antes.</p></details>
+      <details class="faq-item"><summary data-i18n="faq.5.q">Trabalhas com clientes fora de Angola?</summary><p data-i18n="faq.5.a">Sim. Posso trabalhar remotamente com clientes internacionais. A comunicação, os entregáveis, o prazo e as condições são alinhados antes de começar.</p></details>
+      <details class="faq-item"><summary data-i18n="faq.6.q">Como posso pedir um orçamento?</summary><p data-i18n="faq.6.a">Preenche o formulário ou envia uma mensagem pelo WhatsApp. Explica brevemente o teu negócio, o que precisas e o resultado que pretendes alcançar. Se tiveres referências ou exemplos, podes partilhá-los.</p></details>
+    </div>
+    <div class="faq-cta"><p data-i18n="faq.ctaText">Ainda tens dúvidas sobre o teu projeto?</p><a class="btn btn-accent" href="#contact"><span data-i18n="faq.cta">Fala comigo e pede um orçamento</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
 <!-- ================= CONTACT ================= -->
 <section class="sec contact" id="contact" aria-labelledby="contact-h">
   <div class="wrap contact-grid">
@@ -394,7 +412,7 @@
     <form class="form frame" id="form" novalidate aria-labelledby="contact-h">
       <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" id="f-hp" tabindex="-1" autocomplete="off"></label></div>
       <div class="field"><label for="f-name" data-i18n="f.name">Nome</label><input class="inp" id="f-name" name="name" type="text" autocomplete="name" aria-describedby="e-name" required><p class="e" id="e-name" hidden data-key="e.name">Indica o teu nome.</p></div>
-      <div class="field"><label for="f-email" data-i18n="f.email">Email</label><input class="inp" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="e-email" required><p class="e" id="e-email" hidden data-key="e.email">Indica um email válido, por exemplo nome@exemplo.com.</p></div>
+      <div class="field"><label for="f-email" data-i18n="f.email">Email</label><input class="inp" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="e-email"><p class="e" id="e-email" hidden data-key="e.email">Indica um email válido, por exemplo nome@exemplo.com.</p></div>
       <div class="field"><label for="f-service"><span data-i18n="f.service">Serviço de interesse</span> <span class="opt-t" data-i18n="f.opt">(opcional)</span></label>
         <select class="sel" id="f-service" name="service">
           <option value="" data-i18n="f.s0">Seleciona um serviço</option>
@@ -404,7 +422,7 @@
           <option value="other" data-i18n="f.s4">Ainda não sei / outro</option>
         </select></div>
       <div class="field"><label for="f-msg" data-i18n="f.msg">Descrição do projeto</label><textarea class="ta" id="f-msg" name="message" aria-describedby="e-msg" required></textarea><p class="e" id="e-msg" hidden data-key="e.msg">Descreve o projeto em pelo menos 10 caracteres.</p></div>
-      <div class="field"><label for="f-budget"><span data-i18n="f.budget">Orçamento</span> <span class="opt-t" data-i18n="f.opt">(opcional)</span></label><input class="inp" id="f-budget" name="budget" type="text" inputmode="numeric" placeholder="Ex.: a partir de 60 000 Kz ou 300 USD" data-i18n-attr="placeholder:f.bph"></div>
+      <div class="field"><label for="f-budget"><span data-i18n="f.budget">Orçamento</span> <span class="opt-t" data-i18n="f.opt">(opcional)</span></label><input class="inp" id="f-budget" name="budget" type="text" inputmode="numeric" placeholder="Indica um intervalo aproximado, se já tiveres" data-i18n-attr="placeholder:f.bph"></div>
       <div class="field"><label class="consent" for="f-consent"><input type="checkbox" id="f-consent" name="consent" aria-describedby="e-consent" required><span data-i18n="f.consent">Aceito que os meus dados sejam usados apenas para responder a este pedido.</span></label><p class="e" id="e-consent" hidden data-key="e.consent">Aceita o consentimento para continuar.</p></div>
       <div class="form-actions">
         <button class="btn btn-accent" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="f.send">Enviar por email</span></button>
