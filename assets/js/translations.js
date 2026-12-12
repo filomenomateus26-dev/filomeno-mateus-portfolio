@@ -23,8 +23,8 @@ pt:{
   "prj.title":"Conceitos que demonstram a minha abordagem","prj.disc":"Estes projetos são conceitos demonstrativos criados para mostrar a minha abordagem. Não são trabalhos para clientes reais.",
   "prj.badge":"Conceito demonstrativo","prj.cap":"Visual ilustrativo. Não representa um produto em funcionamento.","prj.obj":"Objetivo","prj.approach":"Abordagem","prj.cta":"Quero um projeto semelhante",
   "p1.cat":"Conceito Web Design / Landing Page","p1.t":"Landing page para restaurante","p1.d":"Cenário conceptual: reunir o menu, horário, localização e reserva numa página clara, sobretudo para captar clientes e melhorar a experiência antes de sair de casa.","p1.o":"Através de uma página clara e bem estruturada, o cliente entende rapidamente o que oferece e como reservar.","p1.approach":"Dar prioridade às informações práticas e manter a ação de reserva visível, sem esconder o fluxo principal.",
-  "p2.cat":"Design visual / Redes sociais","p2.t":"Campanha para marca de moda","p2.d":"Conceito de identidade de campanha com peças para redes sociais e formatos verticais para vídeo curto.","p2.o":"Manter uma identidade visual coerente entre publicações e vídeos verticais.",
-  "p3.cat":"Aplicação web / UX Design","p3.t":"Sistema de marcações para barbearia","p3.d":"Conceito de aplicação simples para visualizar serviços, organizar pedidos de marcação e acompanhar o estado dos agendamentos.","p3.o":"Tornar o pedido de marcação simples no telemóvel e o acompanhamento claro.",
+  "p2.cat":"Design visual / Redes sociais","p2.t":"Campanha para marca de moda","p2.d":"Conceito de identidade de campanha com peças para redes sociais e formatos verticais para vídeo curto.","p2.o":"Manter uma identidade visual coerente entre publicações e vídeos verticais.","p2.approach":"Criar um sistema visual consistente e adaptar cada peça ao formato e ao contexto de publicação.",
+  "p3.cat":"Aplicação web / UX Design","p3.t":"Sistema de marcações para barbearia","p3.d":"Conceito de aplicação simples para visualizar serviços, organizar pedidos de marcação e acompanhar o estado dos agendamentos.","p3.o":"Tornar o pedido de marcação simples no telemóvel e o acompanhamento claro.","p3.approach":"Separar a experiência de pedido da visualização operacional, com estados fáceis de identificar.",
   "m1.logo":"Nome do restaurante","m1.links":"Menu · Local · Horário","m1.btn":"Reservar","m1.h":"A tua mesa, à tua espera.","m1.p":"Menu, horário e reserva num só lugar.","m1.cta":"Reservar mesa","m1.menu":"Menu","m1.loc":"Localização","m1.hours":"Horário","m1.addr":"Morada do restaurante","m1.i1":"Entrada da casa","m1.i2":"Prato do dia","m1.i3":"Sobremesa",
   "m2.k":"Campanha","m2.h":"A tua marca, em movimento.","m2.sq":"Peça para redes sociais",
   "m3.h":"Marcar serviço","m3.s1":"Corte","m3.s2":"Barba","m3.s3":"Corte + barba","m3.go":"Pedir marcação","m3.d":"Pedidos","m3.c":"Cliente","m3.st1":"Pendente","m3.st2":"Confirmado","m3.st3":"Concluído",
@@ -43,7 +43,7 @@ pt:{
   "wa.general":"Olá Filomeno, vi o teu portfólio e gostaria de falar sobre um projeto.",
   "pre.p1":"Olá! Gostaria de falar sobre um projeto semelhante ao conceito “Landing page para restaurante”.","pre.p2":"Olá! Gostaria de falar sobre um projeto semelhante ao conceito “Campanha para marca de moda”.","pre.p3":"Olá! Gostaria de falar sobre um projeto semelhante ao conceito “Sistema de marcações para barbearia”.",
   "foot.tag":"Transformo ideias em experiências digitais.","foot.explore":"Explorar","foot.contact":"Contacto","foot.nav":"Rodapé",
-  "meta.title":"Filomeno Mateus — Digital Designer & Web Solutions Freelancer","meta.desc":"Websites, conteúdos visuais e pequenas soluções digitais para marcas e negócios. Filomeno Mateus, Digital Designer & Web Solutions Freelancer em Angola.",
+  "meta.title":"Filomeno Mateus — Digital Designer & Web Solutions Freelancer","meta.desc":"Criação de websites, landing pages, conteúdo audiovisual e aplicações web para marcas e negócios em Angola e no mercado internacional. Filomeno Mateus.",
 },
 en:{
   "skip":"Skip to content","nav.aria":"Main","nav.menu":"Open menu","nav.home":"Home","nav.services":"Services","nav.projects":"Projects","nav.process":"Process","nav.contact":"Contact","lang.aria":"Language","cta.talk":"Let's talk","fab.t":"Chat on WhatsApp","fab.aria":"Chat with me on WhatsApp","role":"Digital Designer & Web Solutions Freelancer",
@@ -86,6 +86,6 @@ en:{
   "wa.general":"Hello Filomeno, I saw your portfolio and I'd like to talk about a project.",
   "pre.p1":"Hello! I'd like to talk about a project similar to the concept “Restaurant landing page”.","pre.p2":"Hello! I'd like to talk about a project similar to the concept “Fashion brand campaign”.","pre.p3":"Hello! I'd like to talk about a project similar to the concept “Barbershop appointment system”.",
   "foot.tag":"I turn ideas into digital experiences.","foot.explore":"Explore","foot.contact":"Contact","foot.nav":"Footer",
-  "meta.title":"Filomeno Mateus — Digital Designer & Web Solutions Freelancer","meta.desc":"Websites, visual content and small digital solutions for brands and businesses. Filomeno Mateus, Digital Designer & Web Solutions Freelancer.",
+  "meta.title":"Filomeno Mateus — Digital Designer & Web Solutions Freelancer","meta.desc":"Websites, landing pages, audiovisual content and web applications for brands and businesses in Angola and internationally. Filomeno Mateus.",
 }}
 ;
