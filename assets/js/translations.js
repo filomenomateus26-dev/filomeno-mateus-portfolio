@@ -3,7 +3,7 @@
    ===================================================================== */
 const T = {
 pt:{
-  "skip":"Saltar para o conteúdo","nav.aria":"Principal","nav.menu":"Abrir menu","nav.home":"Início","nav.services":"Serviços","nav.projects":"Projetos","nav.process":"Processo","nav.contact":"Contacto","lang.aria":"Idioma","cta.talk":"Pedir orçamento","fab.t":"Falar no WhatsApp","fab.aria":"Falar comigo no WhatsApp","role":"Digital Designer & Web Solutions Freelancer",
+  "skip":"Saltar para o conteúdo","nav.aria":"Principal","nav.menu":"Abrir menu","nav.home":"Início","nav.services":"Serviços","nav.projects":"Projetos","nav.process":"Processo","nav.faq":"Perguntas","nav.contact":"Contacto","lang.aria":"Idioma","cta.talk":"Pedir orçamento","fab.t":"Falar no WhatsApp","fab.aria":"Falar comigo no WhatsApp","role":"Digital Designer & Web Solutions Freelancer",
   "hero.eyebrow":"DIGITAL DESIGNER & WEB SOLUTIONS FREELANCER", "hero.h1":"Soluções digitais para apresentar o teu negócio e facilitar o próximo passo.",
   "hero.sub":"Ajudo marcas e pequenos negócios a apresentar os seus serviços, comunicar melhor e simplificar tarefas — com websites, conteúdo visual e ferramentas digitais.",
   "hero.cta1":"Pedir orçamento","hero.cta2":"Explorar projetos","hero.label":"Angola + clientes internacionais",
@@ -49,11 +49,15 @@ pt:{
   "mail.subject":"Pedido de contacto","mail.name":"Nome","mail.email":"Email","mail.service":"Serviço","mail.budget":"Orçamento","mail.none":"não indicado",
   "wa.general":"Olá Filomeno, vi o teu portfólio e gostaria de falar sobre um projeto.",
   "pre.p1":"Olá! Gostaria de falar sobre um projeto semelhante ao conceito “Landing page para restaurante”.","pre.p2":"Olá! Gostaria de falar sobre um projeto semelhante ao conceito “Campanha para marca de moda”.","pre.p3":"Olá! Gostaria de falar sobre um projeto semelhante ao conceito “Sistema de marcações para barbearia”.",
+  "pre.service.websites":"Tipo de negócio:\nObjetivo principal do website:\nPáginas ou funcionalidades necessárias:\nPrazo desejado:",
+  "pre.service.content":"Marca ou produto:\nConteúdo necessário:\nRedes ou plataformas:\nPrazo desejado:",
+  "pre.service.apps":"Processo a organizar:\nQuem vai usar a solução:\nFuncionalidades essenciais:\nPrazo desejado:",
+  "pre.service.other":"Que tarefa ou problema queres resolver?\nQuem vai usar a solução?\nResultado esperado:\nPrazo desejado:",
   "foot.tag":"Transformo ideias em experiências digitais.","foot.explore":"Explorar","foot.contact":"Contacto","foot.nav":"Rodapé",
   "meta.title":"Filomeno Mateus — Digital Designer & Web Solutions Freelancer","meta.desc":"Criação de websites, landing pages, conteúdo audiovisual e aplicações web para marcas e negócios em Angola e no mercado internacional. Filomeno Mateus.",
 },
 en:{
-  "skip":"Skip to content","nav.aria":"Main","nav.menu":"Open menu","nav.home":"Home","nav.services":"Services","nav.projects":"Projects","nav.process":"Process","nav.contact":"Contact","lang.aria":"Language","cta.talk":"Request a quote","fab.t":"Chat on WhatsApp","fab.aria":"Chat with me on WhatsApp","role":"Digital Designer & Web Solutions Freelancer",
+  "skip":"Skip to content","nav.aria":"Main","nav.menu":"Open menu","nav.home":"Home","nav.services":"Services","nav.projects":"Projects","nav.process":"Process","nav.faq":"Questions","nav.contact":"Contact","lang.aria":"Language","cta.talk":"Request a quote","fab.t":"Chat on WhatsApp","fab.aria":"Chat with me on WhatsApp","role":"Digital Designer & Web Solutions Freelancer",
   "hero.eyebrow":"DIGITAL DESIGNER & WEB SOLUTIONS FREELANCER", "hero.h1":"Digital solutions to position your business and make the next step easier.",
   "hero.sub":"I help brands and small businesses present their services, communicate clearly, and simplify tasks with websites, visual content, and digital tools.",
   "hero.cta1":"Request a quote","hero.cta2":"Explore projects","hero.label":"Angola + international clients",
@@ -99,6 +103,10 @@ en:{
   "mail.subject":"Contact request","mail.name":"Name","mail.email":"Email","mail.service":"Service","mail.budget":"Budget","mail.none":"not provided",
   "wa.general":"Hello Filomeno, I saw your portfolio and I'd like to talk about a project.",
   "pre.p1":"Hello! I'd like to talk about a project similar to the concept “Restaurant landing page”.","pre.p2":"Hello! I'd like to talk about a project similar to the concept “Fashion brand campaign”.","pre.p3":"Hello! I'd like to talk about a project similar to the concept “Barbershop appointment system”.",
+  "pre.service.websites":"Business type:\nWebsite's main goal:\nRequired pages or features:\nDesired timeline:",
+  "pre.service.content":"Brand or product:\nContent needed:\nSocial channels or platforms:\nDesired timeline:",
+  "pre.service.apps":"Process to organize:\nWho will use the solution:\nEssential features:\nDesired timeline:",
+  "pre.service.other":"What task or problem do you want to solve?\nWho will use the solution?\nExpected outcome:\nDesired timeline:",
   "foot.tag":"I turn ideas into digital experiences.","foot.explore":"Explore","foot.contact":"Contact","foot.nav":"Footer",
   "meta.title":"Filomeno Mateus — Digital Designer & Web Solutions Freelancer","meta.desc":"Websites, landing pages, audiovisual content and web applications for brands and businesses in Angola and internationally. Filomeno Mateus.",
 }}

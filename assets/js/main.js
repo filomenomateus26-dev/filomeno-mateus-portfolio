@@ -19,6 +19,7 @@ function applyLang(l){
       el.setAttribute(attr, t(key));
     });
   });
+  $$("[data-i18n-alt]").forEach(el => el.setAttribute("alt", t(el.dataset.i18nAlt)));
   $$("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === l)));
   document.title = t("meta.title");
   const md = $('meta[name="description"]'); if (md) md.setAttribute("content", t("meta.desc"));
@@ -30,7 +31,7 @@ function applyLang(l){
   const ta = $("#f-msg");
   if (ta && ta.dataset.auto) ta.value = t("pre." + ta.dataset.auto);
   if (lastStatus) renderStatus(lastStatus.kind, lastStatus.type);
-  $(".field .e[data-key]").forEach(e => { if (e.dataset.key) e.textContent = t(e.dataset.key); });
+  $$(".field .e[data-key]").forEach(e => { if (e.dataset.key) e.textContent = t(e.dataset.key); });
   try { localStorage.setItem("fm-lang", l); } catch(e){}
 }
 $$("[data-lang]").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
@@ -53,6 +54,7 @@ function setMenu(open){
   burger.setAttribute("aria-expanded", String(open));
   mnav.hidden = !open;
   burgerI.setAttribute("href", open ? "#i-x" : "#i-menu");
+  document.body.style.overflow = open ? "hidden" : "";
 }
 burger.addEventListener("click", () => setMenu(burger.getAttribute("aria-expanded") !== "true"));
 $$("#mnav a").forEach(a => a.addEventListener("click", () => setMenu(false)));
@@ -84,12 +86,23 @@ matchMedia("(min-width:960px)").addEventListener("change", e => { if (e.matches)
 
 /* CTAs que escolhem o serviço (e preparam a mensagem nos conceitos) */
 const fService = $("#f-service"), fMsg = $("#f-msg");
+function setAutoBrief(key){
+  if (fMsg.value.trim() && !fMsg.dataset.auto) return;
+  fMsg.dataset.auto = key;
+  fMsg.value = t("pre." + key);
+  clearErr("msg");
+}
+fService.addEventListener("change", () => {
+  if (fService.value) setAutoBrief("service." + fService.value);
+  else if (fMsg.dataset.auto) {
+    fMsg.value = "";
+    delete fMsg.dataset.auto;
+    clearErr("msg");
+  }
+});
 $$("a[data-service]").forEach(a => a.addEventListener("click", () => {
   fService.value = a.dataset.service;
-  clearErr("service");
-  if (a.dataset.project && (!fMsg.value.trim() || fMsg.dataset.auto)) {
-    fMsg.dataset.auto = a.dataset.project; fMsg.value = t("pre." + a.dataset.project); clearErr("msg");
-  }
+  setAutoBrief(a.dataset.project || "service." + a.dataset.service);
 }));
 fMsg.addEventListener("input", () => { delete fMsg.dataset.auto; });
 
@@ -106,6 +119,7 @@ function setErr(k, bad){
   f.el.setAttribute("aria-invalid", bad ? "true" : "false");
   f.err.dataset.key = bad ? "e." + k : "";
   f.err.textContent = bad ? t("e." + k) : "";
+  f.err.hidden = !bad;
 }
 function clearErr(k){ setErr(k, false); }
 function validate(){
@@ -123,6 +137,10 @@ Object.keys(fields).forEach(k => {
   const clearIfValid = () => { if (f.el.getAttribute("aria-invalid") === "true" && f.ok(f.el.value, f.el)) setErr(k, false); };
   f.el.addEventListener("input", clearIfValid);
   f.el.addEventListener("change", clearIfValid);
+});
+form.addEventListener("reset", () => {
+  Object.keys(fields).forEach(k => clearErr(k));
+  delete fMsg.dataset.auto;
 });
 
 let lastStatus = null;

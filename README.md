@@ -45,7 +45,8 @@ Abre `index.html` no navegador, ou dentro da pasta corre `python3 -m http.server
   `{ label: "Instagram", url: "https://www.instagram.com/o_teu_perfil" }`
   Aparecem automaticamente no contacto e no rodapé. Sem perfis, nada é mostrado.
 - **Fotografia:** substitui os três ficheiros em `assets/img/` (520, 780 e 994 px de largura, formato WebP, de preferência com fundo transparente), mantendo os nomes.
-- **Imagens dos projetos:** os três conceitos são desenhados em HTML/CSS dentro de `index.html` (blocos `.vis`). Se quiseres usar imagens reais, coloca-as em `assets/img/` e troca o bloco `.mock` por uma `<img>` com `alt`.
+- **Imagens dos projetos:** os três conceitos usam imagens WebP em `assets/img/`; os respetivos caminhos e textos alternativos estão em `index.html`.
+- **Pedidos de orçamento:** ao escolher um serviço, o formulário sugere um guião de requisitos específico e editável. Os guiões em PT e EN estão em `translations.js` (`pre.service.*`).
 
 ## Ligar um formulário real
 
