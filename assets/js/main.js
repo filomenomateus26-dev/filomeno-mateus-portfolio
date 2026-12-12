@@ -84,12 +84,23 @@ matchMedia("(min-width:960px)").addEventListener("change", e => { if (e.matches)
 
 /* CTAs que escolhem o serviço (e preparam a mensagem nos conceitos) */
 const fService = $("#f-service"), fMsg = $("#f-msg");
+function setAutoBrief(key){
+  if (fMsg.value.trim() && !fMsg.dataset.auto) return;
+  fMsg.dataset.auto = key;
+  fMsg.value = t("pre." + key);
+  clearErr("msg");
+}
+fService.addEventListener("change", () => {
+  if (fService.value) setAutoBrief("service." + fService.value);
+  else if (fMsg.dataset.auto) {
+    fMsg.value = "";
+    delete fMsg.dataset.auto;
+    clearErr("msg");
+  }
+});
 $$("a[data-service]").forEach(a => a.addEventListener("click", () => {
   fService.value = a.dataset.service;
-  clearErr("service");
-  if (a.dataset.project && (!fMsg.value.trim() || fMsg.dataset.auto)) {
-    fMsg.dataset.auto = a.dataset.project; fMsg.value = t("pre." + a.dataset.project); clearErr("msg");
-  }
+  setAutoBrief(a.dataset.project || "service." + a.dataset.service);
 }));
 fMsg.addEventListener("input", () => { delete fMsg.dataset.auto; });
 
